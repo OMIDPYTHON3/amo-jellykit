@@ -1,4 +1,4 @@
-# 🤖 با کمک هوش مصنوعی (AI) کلون و برای اجرای آفلاین آماده شد — Jellykit offline (Raspberry Pi / Ubuntu 24.04 ARM64)
+# 🤖 کلون شده با AI — Jellykit آفلاین برای سرور لینوکسی
 
 آینه کامل و محلی وبسایت عمومی `https://jellykit.site/` برای اجرای بدون اینترنت.
 
@@ -16,7 +16,7 @@
 | `REPORT-INVESTIGATION.md` | گزارش بررسی و وابستگیهای خارجی |
 | `TEST-RESULTS.md` | نتیجه تست آفلاین واقعی |
 
-## نصب نهایی (روی Raspberry Pi)
+## نصب نهایی (روی سرور لینوکسی)
 
 ```bash
 sudo bash /root/opencode/pro3/install.sh
