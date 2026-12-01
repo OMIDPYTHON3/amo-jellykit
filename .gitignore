@@ -1,0 +1,12 @@
+# Local test artifacts / large binaries (not part of the mirror source)
+tools/browser/
+tools/node-test/node_modules/
+tools/node-test/package-lock.json
+tools/_testprofile/
+_research/
+_testdumps/
+_testprofile/
+logs/
+*.log
+*.part
+tools/browser/

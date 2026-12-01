@@ -1,0 +1,11 @@
+{
+  "name": "Jellykit — the local toolbox",
+  "short_name": "Jellykit",
+  "description": "Tools for files, images, documents, data and code. Nothing leaves your device.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f4f0e8",
+  "theme_color": "#f4f0e8",
+  "icons": [{ "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}
