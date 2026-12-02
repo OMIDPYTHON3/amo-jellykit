@@ -4,6 +4,8 @@
 
 ```bash
 python3 -m http.server 8000 --directory jellykit-offline
+
+php -S 0.0.0.0:8000
 # سپس: http://IP-سرور:8000/
 ```
 
